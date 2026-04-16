@@ -6,3 +6,4 @@ account1.deposit(5000)
 print(account1)
 
 account2 = BankAccount
+print(account2)
